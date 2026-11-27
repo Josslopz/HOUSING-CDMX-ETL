@@ -1,0 +1,19 @@
+# Credenciales
+.env
+
+# Datos (el CSV se copia a mano)
+data/raw/*
+!data/raw/.gitkeep
+
+# Dependencias Java / JDBC
+*.jar
+
+# Archivos que genera Spark
+spark-warehouse/
+metastore_db/
+derby.log
+salida_*/
+
+# Sistema
+.DS_Store
+Thumbs.db
