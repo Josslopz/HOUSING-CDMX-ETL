@@ -47,4 +47,4 @@ Proyecto de Analítica de Datos (IPN / UPIICSA): análisis de precios de viviend
 
 ## Equipo
 
-_Agrega aquí los nombres del equipo y la profesora._
+_Agrega aquí los nombres del equipo y el profesor._
