@@ -1,6 +1,6 @@
 # Housing CDMX – ETL
 
-Proyecto de Analítica de Datos (IPN / UPIICSA): análisis de precios de vivienda en la Ciudad de México.
+Proyecto de Analítica de Datos (IPN / UPIICSA): Análisis de precios de vivienda en la Ciudad de México.
 
 **Flujo:** CSV → Spark SQL (limpieza) → MySQL → Cognos Analytics
 
