@@ -47,4 +47,7 @@ Proyecto de Analítica de Datos (IPN / UPIICSA): Análisis de precios de viviend
 
 ## Equipo
 
-_Agrega aquí los nombres del equipo y el profesor._
+Lara José
+Hernández García Audrey Denisse
+Meza Ortiz Higget Alejandro
+Yañez Rivas Lizbeth Erandy
